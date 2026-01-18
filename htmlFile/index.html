@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Primer Docker</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        [class^="btn-"] {
+            border: none;
+            padding: 10px 20px;
+            margin: 5px;
+            border-radius: 5px;
+            cursor: pointer;
+            color: white;
+            font-weight: bold;
+            transition: opacity 0.3s;
+        }
+        .btn-docker { background-color: #2496ed; }
+        .btn-crear { background-color: #28a745; }
+        
+        [class^="btn-"]:hover {
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>¡Hola desde Docker! 🐳</h1>
+        <p>Esta página está corriendo dentro de un contenedor.</p>
+        <button class="btn-docker">Soy Azul</button>
+        <button class="btn-crear">Soy Verde</button>
+    </div>
+</body>
+</html>
