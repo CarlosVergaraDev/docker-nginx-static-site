@@ -6,10 +6,12 @@ This project demonstrates how to build and run a basic Docker container using th
 
 ## Project Structure
 
+```text
 dockerTest/
 ├── Dockerfile
 └── htmlFile/
     └── index.html
+```
 
 ## Requirements
 
